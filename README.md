@@ -1,16 +1,73 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Hari Krishnan</h1>
 
-<!--
-**iam-hari-krishnan/iam-hari-krishnan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Aspiring DevOps Engineer | Cloud Enthusiast | Developer
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Building, Automating and Deploying Applications 🚀
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science Engineering Student
+- ☁️ Interested in Cloud Computing and DevOps
+- 🐧 Learning Linux and Shell Scripting
+- 🔧 Exploring Docker, Kubernetes and Terraform
+- 💻 Experienced with Java, HTML and CSS
+- 🚀 Interested in CI/CD and Automation
+- 🎯 Goal: Become a skilled DevOps Engineer
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+Java | HTML | CSS | JavaScript
+
+### Cloud
+AWS | Microsoft Azure
+
+### DevOps Tools
+Git | GitHub | Linux | Docker | Ansible | Terraform
+
+### Currently Learning
+Kubernetes | Jenkins | CI/CD
+
+---
+
+## 📂 Featured Projects
+
+- 🔥 Fire Safety Monitoring System
+- 🤖 AI Career Copilot
+- 🔐 Insider Threat Detection System
+
+---
+
+## 📜 Certifications
+
+- Microsoft Azure Fundamentals
+- Microsoft Azure AI Fundamentals
+- AWS Fundamentals – GeeksforGeeks
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN
+- Email: YOUR_EMAIL
+
+---
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
